@@ -144,7 +144,7 @@
             "title": "Créditos de traducción",
             "warning": {
                 "title": "Aviso",
-                "text": "Los traductores <cr>NO</c> son desarrolladores de <co>QOLMod</c>, por lo tanto, ellos <cr>no pueden</c> agregar cosas nuevas ni solucionar errores.\nPor favor, <cr>NO</c> le escriba a los traductores para que solucionen errores."
+                "text": "Los traductores <cr>NO</c> son desarrolladores de <co>QOLMod</c>, por lo tanto, ellos <cr>no pueden</c> agregar cosas nuevas ni solucionar errores.\nPor favor, <cr>NO</c> les escribas a los traductores para que solucionen errores."
             }
         },
         "speedhack": {
@@ -250,9 +250,12 @@
             "practice-label": "Solo en práctica",
             "notify-label": "Avisar",
             "per-level-error": "Debes estar dentro de un nivel para editar los ajustes específicos para cada nivel",
+            "disabled-tab": "Desactivado",
+            "global-tab": "Global",
+            "perlevel-tab": "Nivel específico",
             "info-alert": {
                 "title": "Guía para usar los rangos automáticos",
-                "text": "Los rangos permiten que una opción se <cg>active</c> o <cr>desactive</c> automáticamente cuando el porcentaje se encuentre dentro de un rango especificado.\nLa opción \"Activar\" hará que el módulo se <cg>active</c> al estar dentro del rango.\nLa opción \"Desactivar\" hará que el módulo se <cr>desactive</c> al estar dentro del rango."
+                "text": "Los rangos permiten que una opción se <cg>active</c> o <cr>desactive</c> automáticamente cuando el porcentaje se encuentre dentro de un rango especificado.\nAl marcar la casilla, la opción se <cg>activará</c> al estar dentro del rango.\nAl desmarcar la casilla, la opción se <cr>desactivará</c> al estar dentro del rango."
             }
         },
         "enums": {
@@ -475,6 +478,7 @@
             "noclip/player2/max-deaths": "Muertes máx:",
             "show-hitboxes-on-death/death-object-only": "Objeto con el que moriste",
             "show-hitboxes-on-death/trail": "Trazar colisiones",
+            "show-hitboxes-on-death/noclip-objects": "Objeto al ignorar daño",
             "gradient-bg/rotation": "Dirección:",
             "search-on-keypress": "Buscar al pulsar una tecla",
             "disable-shortcuts": "Desactivar accesos directos",
@@ -575,7 +579,7 @@
             "menu-snow": "Ambiente nevado",
             "show-hitboxes/circle-player-hitbox": "Colisión circular",
 	        "startpos-switcher/layout": "Mover controles",
-            "best-in-percentage/hide-from-startpos": "Hides from startpos"
+            "best-in-percentage/hide-from-startpos": "Ocultar al usar un startpos"
         },
         "descriptions": {
             "internal/open-menu": "",
@@ -607,6 +611,7 @@
             "show-hitboxes/hazard-colour": "",
             "show-hitboxes/solid-colour": "",
             "show-hitboxes-on-death": "Muestra las colisiones de los objetos al momento de morir",
+            "show-hitboxes-on-death/noclip-objects": "Muestra las colisiones de los objetos al morir contra ellos con la opción \"Ignorar daño\" activada",
             "no-particles-adv": "Desactiva partículas específicas dentro del juego",
             "no-particles-adv/dash-orb-particles": "Desactiva las partículas al usar una orbe de dash",
             "no-particles-adv/coin-particles": "Desactiva las partículas en los coleccionables (como las monedas)",
@@ -800,7 +805,7 @@
             "no-circles-adv/gamemode-portal-touch": "Desactiva el efecto circular cuando tocas un portal de un vehículo",
             "no-circles-adv/size-portal-touch": "Desactiva el efecto circular cuando tocas un portal de tamaño",
             "fast-chests": "Muestra el botón para cerrar los cofres inmediatamente",
-            "reset-percentage-on-save": "Restablece el porcentaje de un nivel cuando lo guardas dentro el editor",
+            "reset-percentage-on-save": "Restablece el porcentaje de un nivel cuando lo guardas dentro del editor",
             "autoclicker": "Cliquea automáticamente a una cantidad de clics por segundo especificada",
             "autoclicker/player1": "Activa el autocliqueador para el jugador 1",
             "autoclicker/player2": "Activa el autocliqueador para el jugador 2",
@@ -838,8 +843,8 @@
             "show-trajectory/player2/hitbox-trail": "Muestra el trazo de la colisión de la trayectoria del jugador",
             "menu-snow": "Agrega nieve a la pantalla principal",
             "show-hitboxes/circle-player-hitbox": "Muestra la caja de colisión circular en el jugador, raramente usada la verdad",
-	    	"startpos-switcher/layout": "Te permite cambiar la posición de los botones para navegar entre los startpos",
-            "best-in-percentage/hide-from-startpos": "Oculta el porcentaje al jugar desde un startpos"
+	        "startpos-switcher/layout": "Te permite cambiar la posición de los botones para navegar entre los startpos",
+            "best-in-percentage/hide-from-startpos": "Oculta el porcentaje de tu mejor progreso al jugar desde un startpos"
         }
     }
 }
